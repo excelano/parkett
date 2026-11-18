@@ -34,7 +34,7 @@ pub fn csv(table: &Table, columns: &[usize], to: &Path, progress: &AtomicU64, ca
     if same_file(table.path(), to) {
         return Err(t("An export cannot replace the file it is read from.").to_owned());
     }
-    let staging = Staging::for_destination(to).map_err(|e| e.to_string())?;
+    let staging = Staging::for_destination(to);
     match write(table, columns, staging.path(), progress, cancel)? {
         Exported::Written => staging.finish().map(|()| Exported::Written).map_err(|e| e.to_string()),
         Exported::Cancelled => Ok(Exported::Cancelled),

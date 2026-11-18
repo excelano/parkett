@@ -14,8 +14,8 @@ change to one cell moves every byte after it; a tool that rewrote one would
 hand back a different file under the same name. The one thing Parkett writes is
 an export (§7), which is a new file in another format.
 
-It is one binary over egui and eframe, packaged for apt, the Microsoft Store
-and the Mac App Store the way the fleet's other egui applications are.
+It is one binary over egui and eframe, packaged for apt and the Microsoft
+Store the way the fleet's other egui applications are.
 On Windows it draws through Direct3D 12 alone, unless `WGPU_BACKEND` names
 another backend. wgpu's default set includes Vulkan, and creating a Vulkan
 instance loads every installed Vulkan driver into the process, where a faulty

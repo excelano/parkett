@@ -1,28 +1,15 @@
-# The copy both store listings are filled in from. Every line is a claim about
+# The copy the Microsoft Store listing is filled in from. Every line is a claim about
 # the code, so it is reviewed and committed here and the release apps push it;
 # a listing is not edited in a browser. What changed in a release is
 # release-notes.toml.
 #
-# Limits, counted in characters: apple.name and apple.subtitle 30,
-# apple.promotional-text 170, apple.keywords 100 with the commas, description
-# 4,000, microsoft.short-description 500, microsoft.features 20 of 200,
-# microsoft.keywords 7 of 30, the review notes 4,000 each. The German uses the
+# Limits, counted in characters: description 4,000,
+# microsoft.short-description 500, microsoft.features 20 of 200,
+# microsoft.keywords 7 of 30, the review notes 4,000. The German uses the
 # window's own terms, from po/de.po.
 #
 # Author: David M. Anderson
 # Built with AI assistance (Claude, Anthropic)
-
-apple-review-notes = """
-Parkett is a viewer for Apache Parquet files, the columnar data format of Spark, pandas, DuckDB and most data pipelines. It opens a file as a grid of its rows and, under View, File details, a panel describing the file itself.
-
-To review it, open any .parquet file with File, Open, or double-click one in Finder: the bundle imports the type org.apache.parquet and claims it as a viewer. A sample file is in the repository at packaging/demo/observations.parquet: https://github.com/excelano/parkett/raw/main/packaging/demo/observations.parquet
-
-Things to try: scroll, select cells with the arrow keys or the pointer, Shift to extend a selection, Cmd+C to copy it, Cmd+I for the file details, and File, Export as CSV, whose Open button hands the finished file to the application registered for CSV.
-
-The App Sandbox is on with two entitlements: the sandbox itself and read-write access to user-selected files. Parkett never writes to the Parquet file it opened. An export is written to the location chosen in the save panel; replacing an existing file goes through NSFileManager's replaceItemAtURL from the item replacement directory, so nothing is created beside it.
-
-Parkett makes no network connection, keeps no settings or history, and collects nothing.
-"""
 
 microsoft-review-notes = """
 Parkett is a viewer for Apache Parquet files. Open any .parquet file with File, Open; the package associates the extension and adds Parkett under Open With. A sample file is at https://github.com/excelano/parkett/raw/main/packaging/demo/observations.parquet
@@ -34,7 +21,7 @@ The executable links the Visual C++ runtime statically and imports only DLLs tha
 
 [locales."en-us"]
 website = "https://excelano.com/parkett/"
-support = "https://excelano.com/support/?app=Parkett&channel=Mac%20App%20Store"
+support = "https://excelano.com/support/?app=Parkett&channel=Microsoft%20Store"
 privacy = "https://excelano.com/legal/#parkett"
 description = """
 Parquet is how data moves between Spark, pandas, DuckDB, warehouses and pipelines: columnar, compressed, typed, and unreadable without a program. Parkett is that program, for looking. Open a file and its rows are there, millions of them, in a grid that scrolls as fast as the window can draw.
@@ -59,12 +46,6 @@ In English and German.
 OPEN SOURCE
 Parkett is open source under the MIT licence: github.com/excelano/parkett.
 """
-
-[locales."en-us".apple]
-name = "Parkett"
-subtitle = "A viewer for Parquet files"
-promotional-text = "Open a Parquet file of millions of rows and scroll it at once. See its schema, row groups and statistics, copy cells, export CSV. Nothing leaves your Mac."
-keywords = "parquet,arrow,columnar,data,viewer,csv,schema,table,spark,pandas,duckdb,analytics"
 
 [locales."en-us".microsoft]
 name = "Parkett"
@@ -94,7 +75,7 @@ keywords = [
 
 [locales."de-de"]
 website = "https://excelano.com/parkett/"
-support = "https://excelano.com/support/?app=Parkett&channel=Mac%20App%20Store"
+support = "https://excelano.com/support/?app=Parkett&channel=Microsoft%20Store"
 privacy = "https://excelano.com/legal/#parkett"
 description = """
 Parquet ist das Format, in dem Daten zwischen Spark, pandas, DuckDB, Data Warehouses und Pipelines wandern: spaltenorientiert, komprimiert, typisiert und ohne ein Programm nicht lesbar. Parkett ist dieses Programm, zum Ansehen. Öffnen Sie eine Datei, und ihre Zeilen sind da, Millionen davon, in einem Raster, das so schnell scrollt, wie das Fenster zeichnen kann.
@@ -119,12 +100,6 @@ Auf Deutsch und Englisch.
 OPEN SOURCE
 Parkett ist Open Source unter der MIT-Lizenz: github.com/excelano/parkett.
 """
-
-[locales."de-de".apple]
-name = "Parkett: Parquet-Betrachter"
-subtitle = "Parquet-Dateien ansehen"
-promotional-text = "Öffnen Sie eine Parquet-Datei mit Millionen Zeilen und scrollen Sie sofort. Schema, Zeilengruppen, Statistiken, Zellen kopieren, CSV exportieren. Alles bleibt lokal."
-keywords = "parquet,arrow,spaltenorientiert,Daten,Betrachter,csv,Schema,Tabelle,spark,pandas,duckdb"
 
 [locales."de-de".microsoft]
 name = "Parkett"

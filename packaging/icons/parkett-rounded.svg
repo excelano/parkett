@@ -3,7 +3,7 @@
   <clipPath id="rounded"><rect width="64" height="64" rx="14.317"/></clipPath>
   <g clip-path="url(#rounded)">
   <!--
-    Parkett: a basketweave parquet floor, the rounded tile Linux and macOS show as drawn.
+    Parkett: a basketweave parquet floor, the rounded tile Linux shows as drawn.
     Four tiles of three planks, each tile turned from its neighbours, edge
     to edge, light and dark planks on the darker brown of the joints.
 
