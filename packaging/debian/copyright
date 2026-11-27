@@ -4,7 +4,7 @@ Upstream-Contact: David M. Anderson <david.anderson@excelano.com>
 Source: https://github.com/excelano/parkett
 
 Files: *
-Copyright: 2026 Excelano LLC
+Copyright: 2026 David M. Anderson <david.anderson@excelano.com>
 License: MIT
 Comment:
  The executable compiles in the Zstandard library (BSD-3-Clause, Meta
