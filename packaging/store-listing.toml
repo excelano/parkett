@@ -41,7 +41,7 @@ It never writes Parquet and never changes the file it opened. No network connect
 In English and German.
 
 OPEN SOURCE
-Parkett is open source under the MIT licence: github.com/excelano/parkett.
+Parkett is open source under the MIT license: github.com/excelano/parkett.
 """
 
 [locales."en-us".microsoft]
@@ -58,7 +58,7 @@ features = [
   "Export every row, or the columns selected, as CSV, then open it in one click.",
   "Reads Snappy, gzip, Brotli, LZ4 and Zstandard.",
   "Never writes Parquet. No network connection, no account, no telemetry.",
-  "In English and German. Open source under the MIT licence.",
+  "In English and German. Open source under the MIT license.",
 ]
 keywords = [
   "parquet",
