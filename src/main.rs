@@ -7,6 +7,7 @@
 #![warn(clippy::pedantic)]
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
+mod command_line;
 mod grid;
 
 use std::path::{Path, PathBuf};
@@ -58,12 +59,13 @@ const DETAILS: KeyboardShortcut = KeyboardShortcut::new(Modifiers::COMMAND, Key:
 const QUIT: KeyboardShortcut = KeyboardShortcut::new(Modifiers::COMMAND, Key::Q);
 
 fn main() -> eframe::Result {
+    command_line::answer();
     i18n::activate(&[
         ("de", include_str!("../po/de.po")),
         #[cfg(debug_assertions)]
         ("en-x-pseudo", include_str!("../po/en-x-pseudo.po")),
     ]);
-    let path = std::env::args_os().nth(1).map(PathBuf::from);
+    let path = command_line::documents().next();
 
     let viewport = egui::ViewportBuilder::default()
         .with_app_id(APP_ID)

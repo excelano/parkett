@@ -19,7 +19,13 @@ It never writes Parquet and never changes the file it opened. A selection
 copies to the clipboard as tab\-separated rows, and File, Export as CSV writes
 every row, or the columns selected, to a new file.
 .SH OPTIONS
-There are none.
+.TP
+.B \-h ", " \-\-help
+Print a summary and open no window.
+.TP
+.B \-V ", " \-\-version
+Print the version and open no window.
+.PP
 .B parkett
 is a window rather than a command\-line interface.
 .SH ARGUMENTS
