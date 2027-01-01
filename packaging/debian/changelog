@@ -1,3 +1,11 @@
+parkett (0.1.2) unstable; urgency=medium
+
+  * --help and --version answer on the command line
+  * Store listing: the support URL is excelano.com/support with the app and
+    store filled in
+
+ -- David M. Anderson <david.anderson@excelano.com>  Fri, 01 Jan 2027 11:34:38 -0600
+
 parkett (0.1.1) unstable; urgency=medium
 
   * Release notes for 0.1.1
